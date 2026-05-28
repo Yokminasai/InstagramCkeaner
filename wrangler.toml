@@ -1,0 +1,17 @@
+name = "yokminasai-ig-cleaner"
+main = "dist/dist.js"
+site = { directory = "public" }
+
+[env.production]
+routes = [
+  { pattern = "davidarroyo1234.github.io/*", zone_name = "github.io" }
+]
+
+[build]
+command = "npm run build"
+cwd = "."
+watch_paths = ["src/**/*.ts", "src/**/*.tsx", "src/**/*.scss"]
+
+[build.upload]
+format = "service-worker"
+main = "./dist/dist.js"
