@@ -1,11 +1,6 @@
 {
-  "name": "yokminasai-ig-cleaner",
   "buildCommand": "npm run build",
   "outputDirectory": "public",
-  "framework": "other",
-  "env": {
-    "NODE_ENV": "production"
-  },
-  "installCommand": "npm install",
-  "devCommand": "npm run build-dev"
+  "installCommand": "npm install"
 }
+
